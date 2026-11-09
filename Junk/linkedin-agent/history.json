@@ -1,26 +1,6 @@
 [
   {
     "topic": "Cloud Security Architecture and DevSecOps best practices",
-    "summary": "The post details implementing Zero Trust in DevSecOps by enforcing least privilege through granular IAM for microservices, securing APIs with continuous authentication via cloud-native gateways, codifying access policies using Policy-as-Code in CI/CD, and integrating cloud-native security tools.",
-    "date": "2026-06-05T12:55:41.893Z"
-  },
-  {
-    "topic": "Threat Modeling methodologies and secure design patterns",
-    "summary": "The post advocates for strategically integrating specific threat modeling methodologies like STRIDE for initial brainstorming and PASTA for risk-centric analysis, translating these insights into concrete secure design patterns such as identifying trust boundaries to guide input validation and designing for security redundancy.",
-    "date": "2026-06-05T12:56:01.924Z"
-  },
-  {
-    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
-    "summary": "The post highlights that mitigating LLM01: Prompt Injection is challenging due to the fluid distinction between developer instructions and user input in natural language, necessitating human vigilance, user education, and rigorous logging for auditing context as critical defenses.",
-    "date": "2026-06-15T14:58:07.545Z"
-  },
-  {
-    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
-    "summary": "The post discusses the critical challenge of rigorously evaluating the actual privacy posture of deployed RAG systems, advocating for granular, scalable methodologies that detect semantic disclosure and indirect inference risks beyond simple verbatim leakage or PII presence.",
-    "date": "2026-06-15T14:58:28.950Z"
-  },
-  {
-    "topic": "Cloud Security Architecture and DevSecOps best practices",
     "summary": "The post emphasizes embedding security into engineering workflows by providing actionable feedback within existing tools and balancing AI-driven detection and response with human judgment for contextual understanding and privacy considerations.",
     "date": "2026-06-15T14:58:51.897Z"
   },
@@ -248,5 +228,25 @@
     "topic": "Threat Modeling methodologies and secure design patterns",
     "summary": "The post advocates for integrating lightweight, feature-level threat modeling sessions into the sprint backlog as user stories, proactively shaping secure design patterns by identifying trust boundaries and data flows within continuous delivery.",
     "date": "2026-10-26T15:40:16.114Z"
+  },
+  {
+    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
+    "summary": "The post emphasizes a shift in LLM security from preventing prompt injection within the model to containing its consequences through external architectural patterns that enforce identity-based, least-privilege access, granular authorization for tool calls, and strict resource quotas.",
+    "date": "2026-11-09T19:21:56.319Z"
+  },
+  {
+    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
+    "summary": "Federated RAG Pipelines are proposed as an architectural shift combining federated model training with secure retrieval, enabling AI models to learn from distributed, sensitive data sources without the raw data ever leaving its original secure location.",
+    "date": "2026-11-09T19:22:14.911Z"
+  },
+  {
+    "topic": "Cloud Security Architecture and DevSecOps best practices",
+    "summary": "The post advocates for consolidating cloud security platforms, citing integrated approaches like CNAPP, SSE, and SASE as a solution to fragmented visibility and operational overhead caused by disparate point solutions.",
+    "date": "2026-11-09T19:22:37.269Z"
+  },
+  {
+    "topic": "Threat Modeling methodologies and secure design patterns",
+    "summary": "The post details how AI can accelerate scalable threat modeling by automating labor-intensive tasks such as parsing architectural diagrams, identifying attack vectors, flagging trust boundaries, and suggesting specific secure design patterns for data flows and inter-service communication.",
+    "date": "2026-11-09T19:22:58.547Z"
   }
 ]
