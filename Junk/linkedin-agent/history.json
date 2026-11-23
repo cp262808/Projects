@@ -1,26 +1,6 @@
 [
   {
     "topic": "Cloud Security Architecture and DevSecOps best practices",
-    "summary": "The post advocates for architectural commitments like unified visibility, consistent policy enforcement via centralized platforms, immutable backups, and isolated recovery environments to achieve operational simplicity and unbreakable resilience in complex cloud-native DevSecOps environments.",
-    "date": "2026-07-06T12:39:10.537Z"
-  },
-  {
-    "topic": "Threat Modeling methodologies and secure design patterns",
-    "summary": "The post advocates for strategically selecting threat modeling methodologies like STRIDE, PASTA, or attack tree analysis to translate identified threats into concrete, embedded secure design patterns such as robust input validation, secure API gateways, and granular access controls.",
-    "date": "2026-07-06T12:39:39.124Z"
-  },
-  {
-    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
-    "summary": "The post emphasizes that true resilience against prompt injection (LLM01) relies on implementing granular, data source-level access controls and entitlement management, ensuring LLM agents operate with the principle of least privilege to prevent unauthorized access to sensitive records or initiation of actions via integrated tools.",
-    "date": "2026-07-13T11:53:43.208Z"
-  },
-  {
-    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
-    "summary": "The post discusses implementing granular, dynamic policy enforcement within RAG pipelines using \"retrieval-aware policy engines\" and \"just-in-time trust,\" alongside evaluating the performance tradeoffs of integrating Privacy-Enhancing Technologies like homomorphic encryption and secure multi-party computation for real-time applications.",
-    "date": "2026-07-13T11:54:01.620Z"
-  },
-  {
-    "topic": "Cloud Security Architecture and DevSecOps best practices",
     "summary": "The post advocates for integrating privacy-by-design into DevSecOps by architecting data flows to minimize exposure and enable pseudonymization, alongside using automated CI/CD pipeline gates to scan infrastructure-as-code for sensitive data misconfigurations and policy deviations.",
     "date": "2026-07-13T11:54:27.651Z"
   },
@@ -248,5 +228,25 @@
     "topic": "Threat Modeling methodologies and secure design patterns",
     "summary": "The post discusses how specific threat modeling methodologies like LINDDUN guide data minimization and PASTA informs architectural resilience, proactively shaping secure design patterns in systems, with AI potentially synthesizing insights.",
     "date": "2026-11-16T19:06:57.368Z"
+  },
+  {
+    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
+    "summary": "The OWASP Top 10 for LLM Applications (2026) emphasizes Prompt Injection's role as an enabler for severe risks like Excessive Agency and Unbounded Consumption, necessitating a shift towards architectural mitigation through strict least-privilege API access, human-in-the-loop approvals, and rigorous output validation.",
+    "date": "2026-11-23T20:44:18.973Z"
+  },
+  {
+    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
+    "summary": "The post advocates for evolving RAG security by implementing dynamic, retrieval-aware policy engines and just-in-time trust models that enforce minimum-necessary context retrieval per query or session directly within the retrieval layer, rather than relying on static access controls.",
+    "date": "2026-11-23T20:44:37.380Z"
+  },
+  {
+    "topic": "Cloud Security Architecture and DevSecOps best practices",
+    "summary": "The post advocates for scaling DevSecOps governance by embedding security into platform engineering via \"paved paths\" that programmatically encode security rules as pipeline gates, tie granular identity and access to change records, and automatically capture evidence in multi-cloud environments.",
+    "date": "2026-11-23T20:44:59.359Z"
+  },
+  {
+    "topic": "Threat Modeling methodologies and secure design patterns",
+    "summary": "The post advocates for a \"living\" threat modeling process that leverages shared knowledge bases to define and reuse security requirements for components and data flows across multiple applications, significantly reducing late-stage scanner findings.",
+    "date": "2026-11-23T20:45:20.319Z"
   }
 ]
