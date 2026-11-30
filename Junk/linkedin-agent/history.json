@@ -1,26 +1,6 @@
 [
   {
     "topic": "Cloud Security Architecture and DevSecOps best practices",
-    "summary": "The post advocates for integrating privacy-by-design into DevSecOps by architecting data flows to minimize exposure and enable pseudonymization, alongside using automated CI/CD pipeline gates to scan infrastructure-as-code for sensitive data misconfigurations and policy deviations.",
-    "date": "2026-07-13T11:54:27.651Z"
-  },
-  {
-    "topic": "Threat Modeling methodologies and secure design patterns",
-    "summary": "The post advocates for evolving threat model outputs from static documents into dynamic, embedded secure design patterns that adapt to changing platforms, new features, third-party integrations, and emerging AI-related threats by balancing automation with human architectural judgment.",
-    "date": "2026-07-13T11:54:51.125Z"
-  },
-  {
-    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
-    "summary": "The post advocates for mitigating prompt injection by \"left-shifting\" security with robust system prompts that define LLM behavior and architectural segregation of untrusted content to prevent it from influencing core operational directives.",
-    "date": "2026-07-20T11:37:32.717Z"
-  },
-  {
-    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
-    "summary": "The post advocates for using hardware-backed confidential computing, leveraging secure enclaves, to establish a trusted execution environment for securing sensitive data during retrieval and generation operations in RAG systems.",
-    "date": "2026-07-20T11:37:53.571Z"
-  },
-  {
-    "topic": "Cloud Security Architecture and DevSecOps best practices",
     "summary": "The post advocates for securing DevSecOps pipelines and control planes by meticulously managing identities and access within CI/CD using CIEM, hardening build environments, and ensuring immutable images and validated steps to mitigate supply chain risks.",
     "date": "2026-07-20T11:38:16.773Z"
   },
@@ -248,5 +228,25 @@
     "topic": "Threat Modeling methodologies and secure design patterns",
     "summary": "The post advocates for a \"living\" threat modeling process that leverages shared knowledge bases to define and reuse security requirements for components and data flows across multiple applications, significantly reducing late-stage scanner findings.",
     "date": "2026-11-23T20:45:20.319Z"
+  },
+  {
+    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
+    "summary": "Despite Prompt Injection's top ranking, its low public incident rate is attributed to layered security programs that integrate continuous input validation, instruction hierarchy, strict output validation with sandboxing, and operationalized red-teaming to achieve resilience.",
+    "date": "2026-11-30T21:49:39.540Z"
+  },
+  {
+    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
+    "summary": "The post advocates for achieving RAG data sovereignty through architectural containment, specifically by employing local-first data storage, self-hosted embeddings, on-premises LLMs, and local audit logging to prevent sensitive information from leaving controlled infrastructure.",
+    "date": "2026-11-30T21:50:06.402Z"
+  },
+  {
+    "topic": "Cloud Security Architecture and DevSecOps best practices",
+    "summary": "The post details the practical challenge of orchestrating automated security checks like IaC scanning, dependency analysis, secrets detection, and targeted SAST within cloud pipelines, emphasizing smart orchestration to prioritize high-impact issues, minimize false positives, and privacy-aware reporting through sensitive data masking.",
+    "date": "2026-11-30T21:50:29.718Z"
+  },
+  {
+    "topic": "Threat Modeling methodologies and secure design patterns",
+    "summary": "The post describes the evolution of threat modeling into an engineering problem, leveraging formalized languages and systematic methodologies like STRIDE/PASTA to semi-automatically generate attack graphs from architectural inputs and automate threat enumeration.",
+    "date": "2026-11-30T21:50:50.959Z"
   }
 ]
