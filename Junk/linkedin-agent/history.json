@@ -1,26 +1,6 @@
 [
   {
     "topic": "Cloud Security Architecture and DevSecOps best practices",
-    "summary": "The post advocates for securing DevSecOps pipelines and control planes by meticulously managing identities and access within CI/CD using CIEM, hardening build environments, and ensuring immutable images and validated steps to mitigate supply chain risks.",
-    "date": "2026-07-20T11:38:16.773Z"
-  },
-  {
-    "topic": "Threat Modeling methodologies and secure design patterns",
-    "summary": "The post advocates for evolving threat modeling beyond isolated analyses to systematically capture and institutionalize reusable secure design patterns, derived from methodologies like LINDDUN for privacy risks and attack-tree analysis for exploitability, to inform solutions such as data minimization and robust consent management across platforms and third-party integrations.",
-    "date": "2026-07-20T11:38:41.473Z"
-  },
-  {
-    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
-    "summary": "The OWASP Top 10 for LLM Applications (2025) advocates moving beyond prompt-level defenses like prompt injection mitigation to a comprehensive system-level security approach that protects the entire data ecosystem, addressing specific risks such as agents with excessive entitlements and system prompt leakage (LLM07).",
-    "date": "2026-07-27T12:13:00.935Z"
-  },
-  {
-    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
-    "summary": "The post advocates for decentralized or federated RAG architectures where data stays closer to its source and queries are routed to limited-scope knowledge bases, thereby inherently minimizing data exposure and privacy risk at scale.",
-    "date": "2026-07-27T12:13:20.666Z"
-  },
-  {
-    "topic": "Cloud Security Architecture and DevSecOps best practices",
     "summary": "The post advocates for adaptive cloud security architectures that autonomously learn, prioritize, and course-correct by implementing context-aware, privacy-conscious automated remediation for attacks on identities, APIs, and CI/CD pipelines, incorporating data sensitivity, geopatriation compliance, and human judgment gates.",
     "date": "2026-07-27T12:13:51.808Z"
   },
@@ -248,5 +228,25 @@
     "topic": "Threat Modeling methodologies and secure design patterns",
     "summary": "The post describes the evolution of threat modeling into an engineering problem, leveraging formalized languages and systematic methodologies like STRIDE/PASTA to semi-automatically generate attack graphs from architectural inputs and automate threat enumeration.",
     "date": "2026-11-30T21:50:50.959Z"
+  },
+  {
+    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
+    "summary": "Enterprise AI security requires shifting focus from brittle prompt-hardening classifiers to enforcing hard runtime guardrails—such as least-privilege scoping, monitoring, and human-in-the-loop validation—to prevent autonomous agents from executing unauthorized API calls or database queries when compromised.",
+    "date": "2026-12-07T22:19:33.793Z"
+  },
+  {
+    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
+    "summary": "Securing enterprise RAG pipelines requires treating the retrieval boundary as a distinct trust zone—using local differential privacy gates, hybrid encryption, and privacy-aware mechanisms—to prevent the exposure of sensitive collateral information before data reaches the LLM context window.",
+    "date": "2026-12-07T22:19:51.336Z"
+  },
+  {
+    "topic": "Cloud Security Architecture and DevSecOps best practices",
+    "summary": "To maintain developer velocity without creating bottlenecks, cloud security must be integrated directly into delivery frameworks through automated policy checks, ephemeral credentials, and least-privilege identity defaults while carefully tuning scanners to avoid false positives.",
+    "date": "2026-12-07T22:20:09.482Z"
+  },
+  {
+    "topic": "Threat Modeling methodologies and secure design patterns",
+    "summary": "Integrating structured threat-modeling methodologies like STRIDE, PASTA, or LINDDUN early into engineering workflows creates shared mental models that shape practical design choices and identify trust boundary failures that automated scanners miss.",
+    "date": "2026-12-07T22:20:26.974Z"
   }
 ]
