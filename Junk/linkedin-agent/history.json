@@ -1,26 +1,6 @@
 [
   {
     "topic": "Cloud Security Architecture and DevSecOps best practices",
-    "summary": "GitOps improves cloud security by using Git repositories as the single source of truth for defining version-controlled security policies, such as network ACLs and IAM roles, which automated agents then continuously reconcile with the live environment to detect and correct drift.",
-    "date": "2026-08-03T12:14:42.820Z"
-  },
-  {
-    "topic": "Threat Modeling methodologies and secure design patterns",
-    "summary": "The post advocates for leveraging AI and ML tools integrated into DevSecOps workflows to continuously evolve threat modeling by predicting emerging threats, analyzing complex attack scenarios, and suggesting secure design patterns that refine architectural decisions like data flow integrity and granular access controls.",
-    "date": "2026-08-03T12:15:09.099Z"
-  },
-  {
-    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
-    "summary": "The post advocates for integrating human-in-the-loop controls as a deliberate design choice for critical or sensitive LLM workflows to mitigate risks like prompt injection and unintended model behavior.",
-    "date": "2026-08-17T09:32:00.836Z"
-  },
-  {
-    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
-    "summary": "The post details applying Differential Privacy (DP) to embedding vectors during RAG retrieval by injecting calibrated noise, utilizing a privacy budget (epsilon) to balance data privacy and retrieval accuracy, even with moderate epsilon values like 1.",
-    "date": "2026-08-17T09:32:22.947Z"
-  },
-  {
-    "topic": "Cloud Security Architecture and DevSecOps best practices",
     "summary": "The post outlines architectural commitments for responsible AI integration in cloud security, emphasizing privacy-aware data pipelines with differential privacy or synthetic data, building explainable AI components to avoid black box problems, and maintaining human-in-the-loop validation with clear escalation paths.",
     "date": "2026-08-17T09:32:56.866Z"
   },
@@ -248,5 +228,25 @@
     "topic": "Threat Modeling methodologies and secure design patterns",
     "summary": "To prevent expensive post-shipment security fixes, engineering teams must integrate structured threat modeling frameworks like STRIDE, PASTA, and VAST to map data flows and define trust boundaries before writing any code.",
     "date": "2026-12-15T05:56:36.905Z"
+  },
+  {
+    "topic": "Securing LLM applications and prompt injection mitigation patterns (OWASP Top 10 for LLMs)",
+    "summary": "Effective AI security requires moving enforcement mechanisms—such as hard rate limits, pre-execution authorization checks, and untrusted data stream context separation—out of the LLM system prompt and directly into the backend application layer.",
+    "date": "2026-12-28T19:37:40.851Z"
+  },
+  {
+    "topic": "Privacy-preserving AI architectures and secure RAG implementations",
+    "summary": "As federated and distributed RAG architectures pull context across departmental boundaries, emerging approaches like secure multi-party computation, homomorphic encryption for vector search, and federated retriever training are being used to perform semantic search and embedding comparisons over encrypted spaces while balancing cryptographic overhead with enterprise latency demands.",
+    "date": "2026-12-28T19:37:50.098Z"
+  },
+  {
+    "topic": "Cloud Security Architecture and DevSecOps best practices",
+    "summary": "To improve DevSecOps maturity without burning out developers, teams should replace manual reviews and post-commit CI/CD scanning with pre-approved hardened infrastructure modules, least-privilege identity defaults, and policy-as-code running locally in the IDE.",
+    "date": "2026-12-28T19:38:01.149Z"
+  },
+  {
+    "topic": "Threat Modeling methodologies and secure design patterns",
+    "summary": "Effective threat modeling must focus ruthlessly on trust boundaries and data ownership to alter system architecture and simplify data flows rather than merely adding operational overhead and compliance checklists.",
+    "date": "2026-12-28T19:38:12.489Z"
   }
 ]
